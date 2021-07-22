@@ -15,7 +15,7 @@
 > https://github.com/mnogom/python-project-lvl3/blob/54f4725f65d3c90a191971b30b8c8b4e06fa8e18/page_loader/loader.py#L141 \
 > Соответственно, я бы предложил именование чуть проще, `assets_path`, к примеру.
 
-> [ ]
+> [x]
 > https://github.com/mnogom/python-project-lvl3/blob/54f4725f65d3c90a191971b30b8c8b4e06fa8e18/page_loader/loader.py#L27 \
 > Не совсем понятно предназначение этой строчки. Предлагаю разобрать устно.
 
@@ -37,7 +37,7 @@
 > https://github.com/mnogom/python-project-lvl3/blob/54f4725f65d3c90a191971b30b8c8b4e06fa8e18/page_loader/loader.py#L82 \
 > Как насчет просто `assets`? Тогда и дальше перебор будет лучше выглядеть: `for asset in assets`.
 
-> [ ]
+> [x]
 > https://github.com/mnogom/python-project-lvl3/blob/54f4725f65d3c90a191971b30b8c8b4e06fa8e18/page_loader/loader.py#L94 \
 > Можно также `asset_path`, чтобы все оказалось в одной парадигме именований.
 >> mm: `assets_dir_name`
